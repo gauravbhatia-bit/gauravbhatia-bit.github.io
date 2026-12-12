@@ -286,7 +286,7 @@
     </div>
 
     <div class="marks">
-      <div class="mark"><div class="num" data-count="22">0</div><div class="lbl">Projects on GitHub</div></div>
+      <div class="mark"><div class="num" data-count="23">0</div><div class="lbl">Projects on GitHub</div></div>
       <div class="mark"><div class="num" data-count="8">0</div><div class="lbl">In the energy sector</div></div>
       <div class="mark"><div class="num" data-count="5">0</div><div class="lbl">Live apps you can open</div></div>
       <div class="mark"><div class="num" data-count="1">0</div><div class="lbl">MSc thesis completed</div></div>
@@ -359,7 +359,7 @@
         <div class="card-head">
           <div>
             <h3>What's in the repositories</h3>
-            <div class="hint">Counted from the 22 projects listed below</div>
+            <div class="hint">Counted from the 23 projects listed below</div>
           </div>
           <div class="seg" role="group" aria-label="Breakdown">
             <button data-mix="method" aria-pressed="true">Method</button>
@@ -529,7 +529,7 @@ const CATS = {
   ts:'Time series', ml:'Machine learning', nlp:'NLP',
   genai:'GenAI & LLM', causal:'Causal & event study', bi:'BI, SQL & dashboards'
 };
-const DOMAINS = { energy:'Energy', retail:'Retail & pricing', mobility:'Mobility & tolling', bi:'Business analytics', finance:'Finance education' };
+const DOMAINS = { energy:'Energy', retail:'Retail & pricing', mobility:'Mobility & tolling', bi:'Business analytics', finance:'Finance education', service:'Customer service' };
 
 const PROJECTS = [
   { repo:'office-energy-forecasting-dashboard', title:'Office energy consumption forecasting',
@@ -538,6 +538,12 @@ const PROJECTS = [
     desc:'ML-powered office energy consumption forecasting with a CO₂ savings calculator, built for CleanTech and smart-building applications.',
     fact:'XGBoost tuned with Optuna over 50 trials, served as a Streamlit app.',
     tags:['Python 3.10','XGBoost','Optuna','Streamlit','pandas'] },
+
+  { repo:'call-center-staffing-forecast', title:'Call-centre staffing forecast',
+    cats:['bi','ts'], domain:'service',
+    desc:'End-to-end customer-service analytics on 440,849 real bank call-centre calls: BigQuery SQL and a Looker Studio KPI dashboard, a Prophet forecast, Erlang C staffing per hour and a one-slide shift recommendation.',
+    fact:'Prophet beat a naive baseline (26.4% vs 36.1% MAPE) in a 7-model rolling backtest. The peaks were 2\u20133 agents short while total hours matched need, so the fix is moving ~6 agent-hours a day, not hiring.',
+    tags:['BigQuery','SQL','Looker Studio','Prophet','SARIMA','Erlang C'] },
 
   { repo:'dutch-risk-radar', title:'Dutch business risk radar — US–Iran war 2026',
     cats:['nlp','causal'], domain:'energy',
